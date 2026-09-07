@@ -5,6 +5,12 @@
 
 <h2 align="left">Finished projects</h2>
 
+<h3 align="left">Outer Core Projects</h3>
+|                               Project                               |                           Description                           |  Mark   |                                                               Language                                                                 |
+| :-----------------------------------------------------------------: | :-------------------------------------------------------------: | :-----: | :------------------------------------------------------------------------------------------------------------------------------------: |
+| [Cloud-1](https://github.com/ines-sainz/cloud-1)                    | Cloud infrastructure based on Docker and automated with Ansible | 100/100 | <img src="https://github.com/devicons/devicon/blob/master/icons/ansible/ansible-plain-wordmark.svg" width="30" height="30" alt="Ansible"> <img src="https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original-wordmark.svg" width="30" height="30" alt="Terraform"> <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-plain-wordmark.svg" width="30" height="30" alt="Docker"> |
+
+<h3 align="left">Common Core Projects</h3>
 |                               Project                               |                        Description                       |  Mark   |                                                               Language                                                                 |
 | :-----------------------------------------------------------------: | :------------------------------------------------------: | :-----: | :------------------------------------------------------------------------------------------------------------------------------------: |
 | [Libft](https://github.com/ines-sainz/Libft)                        | Library of C functions                                   | 125/100 | <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/c/c-original.svg" width="30" height="30" alt="C">                     |
@@ -29,8 +35,6 @@
 |                   Project                      |      Description        |  Language   |
 | :--------------------------------------------: | :---------------------: | :---------: |
 | [Libasm](https://github.com/ines-sainz/libasm) | Librería en ensamblador | Ensamblador |
-| [Cloud-1](https://github.com/Alvaro297/Cloud-1)| Cloud y ansible         | Ansible y cloud |
-
 
 <h2 align="left">Languages and more</h2>
 
@@ -39,6 +43,7 @@
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/c/c-original.svg" width="40" height="40" alt="C"/>
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/>
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/ansible/ansible-plain-wordmark.svg" width="40" height="40" alt="Ansible">
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwindcss"/>
